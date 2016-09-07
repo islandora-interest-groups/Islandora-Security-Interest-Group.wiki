@@ -10,7 +10,7 @@ Because of the nature of the risk, avoid discussing security vulnerabilities pub
 
 ### Security notifications will be distributed via the following methods.
 
-[https://groups.google.com/group/islandora](https://groups.google.com/group/islandora)
+[https://groups.google.com/group/islandora](https://groups.google.com/group/islandora)<br/>
 [http://islandora.ca/news](http://islandora.ca/news)
 
 
