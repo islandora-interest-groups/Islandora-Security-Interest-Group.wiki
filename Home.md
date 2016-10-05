@@ -1,7 +1,7 @@
 ## Post ideas for a topic four ISIG to discuss
 * Post in [Google Groups](https://groups.google.com/forum/#!forum/islandora)
-* Create Pull Request to add to the agenda found in the next scheduled Meeting Notes
-* Add to the agenda on the Google doc for the next meeting
+* Create [Pull Request](https://github.com/islandora-interest-groups/Islandora-Security-Interest-Group/pulls) to add to the agenda found in the next scheduled Meeting Notes
+* Add to the agenda on the [Google doc](https://drive.google.com/open?id=0Bzhrcuu-EI9YLTFZbVpqVllVdzg) for the next meeting
 * [Create an issue](https://github.com/islandora-interest-groups/Islandora-Security-Interest-Group/issues)
 
 ## Repository Folder Structure
