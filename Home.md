@@ -16,6 +16,7 @@ $ /Islandora-Security-Interest-Group
 │   ├── . . . 
 │   └── Notes_Template.md    # Format for how the meeting minutes should look
 ├── security_docs            # Directory for Security Documentation
+│   ├── . . .                # Feel free to start a topic
 │   └── README.md            # Format for how the documents should look
 └── workflow                 # Directory for teams to deposit their workflows
     ├── . . . 
