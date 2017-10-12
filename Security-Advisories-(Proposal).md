@@ -10,4 +10,5 @@
 ## January 1st, 2017
 - ![Islandora-123](https://placehold.it/15/f03c15/000000?text=+) `Islandora-123`[Islandora-123](https://jira.duraspace.org/browse/ISLANDORA-1999) Many calls to exec() are not sanitized...
 
-# <---- THIS IS AN EXAMPLE AND NOT A REAL ADVISORY ---->
+# <----------- XXXXX ----------->
+## This is an EXAMPLE and NOT a real Advisory
