@@ -1,3 +1,5 @@
+# <----------- Proposal ----------->
+
 ### Impact key
 
 - ![Critical Vulnerability](https://placehold.it/15/f03c15/000000?text=+) `Critical Vulnerability` can be used to run attacker code and install software, requiring no elevated user permissions.
@@ -6,4 +8,6 @@
 - ![Low Minor security](https://placehold.it/15/1589F0/000000?text=+) `Low Minor security` vulnerabilities such as Denial of Service attacks, minor data leaks, or spoofs.
 
 ## January 1st, 2017
-- ![Islandora-123](https://placehold.it/15/f03c15/000000?text=+) `[Islandora-123](#Islandora-123)` Example of a security advisory announce.
+- ![Islandora-123](https://placehold.it/15/f03c15/000000?text=+) `Islandora-123`[Islandora-123](https://jira.duraspace.org/browse/ISLANDORA-1999) Many calls to exec() are not sanitized...
+
+# <---- THIS IS AN EXAMPLE AND NOT A REAL ADVISORY ---->
